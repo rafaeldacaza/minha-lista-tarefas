@@ -1,0 +1,122 @@
+
+/* cofiguração geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* main box */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 16px;
+    min-width: 0;
+}
+
+form button {
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Lista de tarefas */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background-color: #f8f9fa;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* tarefas concluída */
+.concluida {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* botão remover */
+li button {
+    background-color: #dc2626;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+li button:hover {
+    background-color: #b91c1c;
+}
+
+/* mensagem de lista vazia */
+.mensagem-vazia {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
